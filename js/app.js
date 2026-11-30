@@ -54,16 +54,16 @@ document.addEventListener('DOMContentLoaded', () => {
     "service-talent.html": "assets/icons/navigation/talent.svg",
     "service-web-portals.html": "assets/icons/navigation/web.svg",
     "service-offshore-nearshore.html": "assets/icons/navigation/global.svg",
-    "tech-d365-crm.html": "assets/brands/dynamics-365.svg",
-    "tech-d365-finance.html": "assets/brands/dynamics-365.svg",
-    "tech-copilot.html": "assets/brands/copilot-studio.svg",
-    "tech-fabric.html": "assets/brands/microsoft-fabric.svg",
-    "tech-purview.html": "assets/brands/microsoft-purview.svg",
-    "tech-aws-bedrock.html": "assets/brands/aws.svg",
-    "tech-google-vertex.html": "assets/brands/google-cloud.svg",
+    "tech-d365-crm.html": "assets/icons/technology/d365-sales-customer-service.svg",
+    "tech-d365-finance.html": "assets/icons/technology/d365-finance-operations.svg",
+    "tech-copilot.html": "assets/icons/technology/copilot-studio-ai.svg",
+    "tech-fabric.html": "assets/icons/technology/microsoft-fabric.svg",
+    "tech-purview.html": "assets/icons/technology/microsoft-purview.svg",
+    "tech-aws-bedrock.html": "assets/icons/technology/aws-bedrock.svg",
+    "tech-google-vertex.html": "assets/icons/technology/google-cloud-vertex.svg",
     "tech-microsoft.html": "assets/brands/microsoft-azure.svg",
-    "tech-mobile-web.html": "assets/icons/navigation/web.svg",
-    "tech-iq.html": "assets/icons/navigation/search.svg"
+    "tech-mobile-web.html": "assets/icons/technology/mobile-web.svg",
+    "tech-iq.html": "assets/icons/technology/knowledge-search.svg"
 };
   function setMenuIcon(icon,href){
     icon.classList.add("nav-product-icon");icon.setAttribute("aria-hidden","true");
