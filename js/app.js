@@ -87,6 +87,18 @@ document.addEventListener('DOMContentLoaded', () => {
       setMenuIcon(icon,item.getAttribute('href'));
     });
   });
+  // The mobile Technology submenu repeats the desktop category headings, above the same links.
+  const desktopTech=[...document.querySelectorAll('.nav-dropdown')].find(d=>d.querySelector('a')?.getAttribute('href')==='technology.html')?.querySelector('.nav-dropdown-content');
+  const mobileTech=[...document.querySelectorAll('.mobile-nav-item-has-children')].find(li=>li.querySelector('a')?.getAttribute('href')==='technology.html')?.querySelector('.mobile-nav-submenu');
+  if(desktopTech&&mobileTech&&!mobileTech.querySelector('.nav-group-title')){
+    desktopTech.querySelectorAll('.nav-group-title').forEach(title=>{
+      let next=title.nextElementSibling;while(next&&!next.matches('.nav-dropdown-item'))next=next.nextElementSibling;
+      const target=next&&mobileTech.querySelector(`a[href="${next.getAttribute('href')}"]`)?.closest('li');
+      if(!target)return;
+      const heading=document.createElement('li');heading.className='nav-group-title';heading.textContent=title.textContent;
+      mobileTech.insertBefore(heading,target);
+    });
+  }
   document.querySelectorAll('.mobile-nav-submenu a').forEach(link=>{
     let icon=link.querySelector('.mobile-menu-icon');
     if(!icon){icon=document.createElement('span');icon.className='mobile-menu-icon';link.prepend(icon);}
